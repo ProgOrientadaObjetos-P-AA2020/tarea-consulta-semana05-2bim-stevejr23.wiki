@@ -17,7 +17,7 @@ A grandes rasgos, una clase de Test realizada para ser tratada por JUnit 4 tiene
 * @AfterClass: ejecuta el método (estático) que la contiene justo después del último test.
 * @Ignore: evita la ejecución del tests. No es muy recomendable su uso porque puede ocultar test fallidos. Si dudamos si el test debe estar o no, quizás borrarlo es la mejor de las decisiones.
 # Ejemplos
-https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-stevejr23/tree/master/Imagenes
+![as](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-stevejr23/tree/master/Imagenes)![Imegen 1](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-stevejr23/blob/master/Imagenes/WhatsApp%20Image%202020-07-08%20at%2012.37.23%20(1).jpeg)
 # Bibliografía 
 Casos de prueba: JUnit. (2014, 26 junio). Curso de Especialista en Aplicaciones y Servicio Web con Java Enterprise. http://www.jtech.ua.es/j2ee/publico/lja-2012-13/sesion04-apuntes.html
 
